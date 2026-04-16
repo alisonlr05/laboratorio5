@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>To-Do App</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <div class="app-wrapper">
+    <header class="app-header">
+      <span class="header-icon">✦</span>
+      <h1 class="app-title">To-Do App</h1>
+      <p class="app-subtitle">Organiza tu día con claridad</p>
+    </header>
+
+    <div class="input-section">
+      <div class="input-row">
+        <input
+          type="text"
+          id="taskInput"
+          class="task-input"
+          placeholder="Escribe una nueva tarea..."
+          maxlength="120"
+        />
+        <button id="addBtn" class="add-btn" title="Agregar tarea">
+          <span class="btn-icon">Agregar Tarea</span>
+        </button>
+      </div>
+      <p id="errorMsg" class="error-msg" aria-live="polite"></p>
+    </div>
+
+    <div class="counter-bar">
+      <span class="counter-label">Tareas pendientes:</span>
+      <span id="pendingCount" class="counter-badge">0</span>
+    </div>
+
+    <ul id="taskList" class="task-list"></ul>
+
+    <p id="emptyState" class="empty-state">
+      ¡Sin tareas por ahora! Agrega una arriba 🎉
+    </p>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
